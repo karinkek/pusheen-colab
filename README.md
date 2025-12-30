@@ -1,0 +1,1 @@
+A machine learning program. The final version of the project. Taken during participation in the All-Russian hackathon "Expedition. Data Science". The program trains the machine to find archaeological sites on Lidar images.
